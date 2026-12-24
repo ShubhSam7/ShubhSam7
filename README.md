@@ -2,7 +2,7 @@
 
 I'm a final-year Computer Science student at IIIT Nagpur, graduating in 2027. From June to December 2026 I was a backend developer intern at [Habuild](https://habuild.in).
 
-[LinkedIn](https://www.linkedin.com/in/shubh-samaiya-9a3aa527b/) &nbsp;·&nbsp; [Email](mailto:shubhsamaiya7@gmail.com) &nbsp;·&nbsp; [X](https://x.com/shubhsam_)
+[Portfolio](https://www.shubhsam.me) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/shubh-samaiya-9a3aa527b/) &nbsp;·&nbsp; [Email](mailto:shubhsamaiya7@gmail.com) &nbsp;·&nbsp; [X](https://x.com/shubhsam_)
 
 ## Things I've built
 
